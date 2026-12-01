@@ -4,9 +4,83 @@
   box-sizing: border-box;
 }
 
+.admin_dashboard{
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns:220px 1fr;
+  grid-template-rows: 70px 1fr 60px;
 
+  grid-template-areas: 
+    " header  header"
+    "sidebar  main"
+    "footer footer"
+}
+
+.header{
+  grid-area: header;
+  
+  color: white;
+}
 
 
 .navbar{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+/* padding: 24px; */
+background: #1e293b;
+}
 
+.search-bar{
+  padding-top: 18px;
+}
+
+.profile{
+  text-decoration: none;
+  padding-top: 13px;
+}
+
+.sidebar{
+  display: flex;
+  flex-direction: column;
+  background-color: rosybrown;
+  padding-left: 7px;
+  gap: 25px;
+}
+
+.sidebar_items{
+  text-decoration: none;
+}
+
+.main{
+background-color: darksalmon;
+}
+.statics-card{
+  display: grid;
+  grid-template-columns: 200px 200px;
+  gap: 30px;
+}
+
+.section_table{
+  background-color: dimgray;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-left: 100px;
+}
+
+.static_card{
+  padding: 20px;
+}
+
+@media (max-width: 650px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+
+    grid-template-rows: 70px auto 1fr 60px;
+
+    grid-template-areas:
+      "header"
+      "sidebar"
+      "main"
+      "footer";
+  }
 }
