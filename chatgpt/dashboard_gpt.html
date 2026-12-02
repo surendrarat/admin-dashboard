@@ -1,0 +1,168 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="A responsive admin dashboard built with HTML and CSS Grid."
+  />
+
+  <title>Admin Dashboard | Surendar</title>
+  <link rel="stylesheet" href="dashboard_gpt.css" />
+</head>
+
+<body>
+  <div class="admin-dashboard">
+
+    <!-- Header -->
+    <header class="header">
+      <a href="#dashboard" class="brand">
+        <span class="brand-logo">S</span>
+        <span>AdminPanel</span>
+      </a>
+
+      <form class="search-form" role="search">
+        <label class="visually-hidden" for="dashboard-search">
+          Search dashboard
+        </label>
+        <input
+          type="search"
+          id="dashboard-search"
+          placeholder="Search anything..."
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <a href="#profile" class="profile-link">Profile</a>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Main navigation">
+      <p class="sidebar-heading">MENU</p>
+
+      <nav class="sidebar-nav">
+        <a href="#dashboard" class="sidebar-link active">
+          Dashboard
+        </a>
+        <a href="#users" class="sidebar-link">Users</a>
+        <a href="#projects" class="sidebar-link">Projects</a>
+        <a href="#settings" class="sidebar-link">Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content" id="dashboard">
+
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">OVERVIEW</p>
+          <h1>Dashboard</h1>
+          <p>Welcome back! Here is your project summary.</p>
+        </div>
+      </section>
+
+      <!-- Statistics -->
+      <section class="stats-grid" aria-label="Statistics">
+
+        <article class="stat-card">
+          <p class="stat-label">Total Users</p>
+          <h2>2,450</h2>
+          <p class="stat-change">+12% this month</p>
+        </article>
+
+        <article class="stat-card">
+          <p class="stat-label">Total Projects</p>
+          <h2>128</h2>
+          <p class="stat-change">+8% this month</p>
+        </article>
+
+        <article class="stat-card">
+          <p class="stat-label">Revenue</p>
+          <h2>₹85,000</h2>
+          <p class="stat-change">+15% this month</p>
+        </article>
+
+        <article class="stat-card">
+          <p class="stat-label">Pending Tasks</p>
+          <h2>24</h2>
+          <p class="stat-change neutral">Needs attention</p>
+        </article>
+
+      </section>
+
+      <!-- Analytics -->
+      <section class="analytics-panel">
+        <div class="section-heading">
+          <div>
+            <h2>Analytics</h2>
+            <p>Monthly performance overview</p>
+          </div>
+          <span class="panel-tag">Last 30 days</span>
+        </div>
+
+        <div class="chart-placeholder" role="img"
+             aria-label="Placeholder for a monthly analytics chart">
+          <p>Analytics chart will appear here</p>
+          <span>Connect a chart library or real data to display results.</span>
+        </div>
+      </section>
+
+      <!-- Projects table -->
+      <section class="projects-panel" id="projects">
+        <div class="section-heading">
+          <div>
+            <h2>Recent Projects</h2>
+            <p>Overview of your latest projects</p>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Project name</th>
+                <th scope="col">Description</th>
+                <th scope="col">Contact</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Study Motion</td>
+                <td>Educational platform</td>
+                <td>34422432</td>
+                <td><span class="status completed">Completed</span></td>
+              </tr>
+
+              <tr>
+                <td>DoctorMap</td>
+                <td>Doctor appointment booking</td>
+                <td>54564543</td>
+                <td><span class="status progress">In progress</span></td>
+              </tr>
+
+              <tr>
+                <td>Book Movies</td>
+                <td>Movie ticket booking</td>
+                <td>35564544</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2026 AdminPanel. Built with HTML and CSS.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
