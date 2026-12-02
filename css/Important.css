@@ -1,0 +1,80 @@
+ /* <!-- we are working with many important css things  -->
+
+
+   <!-- Responsive design and media queries  --> */
+.container{
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width=769px) {
+  .cards{
+    grid-template-columns: repeat(2 , 1fr);
+  }
+}
+
+  @media (max-width: 480px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* CSS pseudo classes -- based on their state or position  */
+button.hover{
+  background-color: aquamarine;
+}
+
+input:focus{
+  background-color: blueviolet;
+}
+
+input:required{
+  border-left: 2px solid red;
+}
+
+li:first-child{
+  color: red;
+}
+li:last-child{
+  color: rgb(42, 190, 180);
+}
+
+a:visited{
+  color: purple;
+}
+
+
+/* CSS pseudo Element style a particular part of an element or insert decorative content.  */
+
+.heading::after{
+   content: "★ ";
+  color: orange;
+}
+
+.heading::after{
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: blue;
+}
+
+p::first-letter{
+  font-size: 30px;
+  font-weight: bold;
+}
+
+p::selection{
+  background: yellow;
+}
+
+/* CSS Transform --Transform change the visual position , size , rotation and shape of the element */
+
