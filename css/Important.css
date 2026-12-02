@@ -78,3 +78,97 @@ p::selection{
 
 /* CSS Transform --Transform change the visual position , size , rotation and shape of the element */
 
+.cards{
+  transform: translateX(20px);
+}
+
+.box{
+  transform: scale(1.4);
+}
+
+.image{
+  transform: rotate(10deg);
+}
+
+/* CSS transitions --
+Transitions make changes smooth instead of immediate. */
+
+.button {
+  background: royalblue;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+
+  transition: background 0.3s ease,
+              transform 0.3s ease;
+}
+
+.button:hover {
+  background: darkblue;
+  transform: translateY(-3px);
+}
+
+/* CSS animations and keyframes
+Transitions generally animate a change between states. Keyframe animations can define multiple stages and run automatically. */
+@keyframes moveBox {
+  0% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(100px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.box {
+  animation: moveBox 2s ease-in-out infinite;
+}
+
+/* CSS variable and architecture  */
+:root{
+    --primary-color: #2563eb;
+  --secondary-color: #172033;
+  --spacing: 20px;
+  --radius: 12px;
+}
+
+.button {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+/* Advanced selectors
+These are useful when working on larger projects */
+/* Attribute selector */
+input[type="email"] {
+  border: 1px solid blue;
+}
+
+/* Descendant selector */
+.card p {
+  color: gray;
+}
+
+/* Direct child selector */
+.card > h2 {
+  font-size: 22px;
+}
+
+/* Adjacent sibling */
+h2 + p {
+  margin-top: 5px;
+}
+
+/* General sibling */
+h2 ~ p {
+  color: gray;
+}
+
+/* Exclusion */
+button:not(.disabled) {
+  cursor: pointer;
+}
